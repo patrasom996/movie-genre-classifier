@@ -1,0 +1,20 @@
+# --- Python Junk ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+env/
+
+# --- Jupyter Notebook Junk ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- Data & Large Files ---
+# We ignore the CSVs because they are usually too large for GitHub
+*.csv
+*.txt
+!requirements.txt
+
+# --- Streamlit Junk ---
+.streamlit/
