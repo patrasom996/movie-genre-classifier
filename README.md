@@ -3,7 +3,7 @@
 An automated system to classify movie genres based on plot summaries and titles. This project explores Natural Language Processing (NLP) and compares various classification algorithms to find the most accurate model.
 
 ## Performance Summary
-I conducted a "Model Tournament" to identify the best algorithm for text-based classification:
+
 * **Naive Bayes:** 55.8% (Fast baseline)
 * **Logistic Regression:** 69.5%
 * **Linear SVC (Winner):** **85.3% Accuracy**
