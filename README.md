@@ -6,7 +6,7 @@ An automated system to classify movie genres based on plot summaries and titles.
 
 * **Naive Bayes:** 55.8% (Fast baseline)
 * **Logistic Regression:** 69.5%
-* **Linear SVC (Winner):** **85.3% Accuracy**
+* **Linear SVC:** **85.3% Accuracy**
 
 ## Dataset Distribution
 The model was trained on a dataset of over 54,000 movies. As seen in the distribution analysis, **Drama** and **Documentary** were the most prevalent genres, providing the AI with rich context for these categories.
